@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>De La Salle G12 Fantasy League</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>De La Salle G12 Fantasy League</h1>
+  </header>
+
+  <section id="auth">
+    <h2>Login</h2>
+    <input type="email" id="email" placeholder="Enter your email">
+    <button onclick="login()">Login</button>
+    <p id="welcome"></p>
+  </section>
+
+  <section id="squad" style="display:none;">
+    <h2>Build Your Squad (6 Starters + 2 Bench)</h2>
+    <input type="file" id="csvFile" accept=".csv" onchange="importCSV(event)">
+    <div id="playerList"></div>
+    <button onclick="finalizeSquad()">Finalize Squad</button>
+  </section>
+
+  <section id="leaderboard" style="display:none;">
+    <h2>Leaderboard</h2>
+    <div id="leaderboardTable"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
